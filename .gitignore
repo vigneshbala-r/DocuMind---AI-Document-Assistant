@@ -1,0 +1,26 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# API keys and secrets
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Personal uploaded documents
+uploads/
+
+# Local databases (if containing personal data)
+*.db
+*.sqlite3

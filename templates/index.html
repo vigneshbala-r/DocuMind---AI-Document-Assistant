@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DocuMind | AI Document Assistant</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">D</div>
+
+                <div class="brand-details">
+                    <h2>DocuMind</h2>
+                    <p>AI Document Assistant</p>
+                </div>
+            </div>
+
+            <button
+                type="button"
+                class="new-chat-btn"
+                id="newChatBtn"
+            >
+                <span>＋</span>
+                New Chat
+            </button>
+
+            <div class="sidebar-section">
+
+                <p class="section-heading">WORKSPACE</p>
+
+                <div class="sidebar-item active">
+                    <span>▤</span>
+                    Documents
+                </div>
+
+            </div>
+
+            <div class="sidebar-section history-section">
+
+                <p class="section-heading">CHAT HISTORY</p>
+
+                <div
+                    id="conversationList"
+                    class="conversation-list"
+                >
+                    <p class="history-empty">
+                        No conversations yet.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="sidebar-bottom">
+
+                <div class="status-indicator"></div>
+
+                <div>
+                    <strong>AI Engine Active</strong>
+                    <p>Gemini + FAISS RAG</p>
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <h1>Document Assistant</h1>
+
+                    <p>
+                        Upload documents and ask questions using AI.
+                    </p>
+                </div>
+
+                <div class="topbar-badge">
+                    <span></span>
+                    System Online
+                </div>
+
+            </header>
+
+
+            <div class="workspace">
+
+                <section class="document-panel">
+
+                    <div class="panel-heading">
+                        <h2>Your Document</h2>
+                        <span class="small-label">PDF</span>
+                    </div>
+
+                    <div
+                        class="upload-area"
+                        id="uploadArea"
+                    >
+
+                        <div class="upload-icon">↑</div>
+
+                        <h3>Upload your PDF</h3>
+
+                        <p>
+                            Drag and drop your file here
+                            or browse your computer.
+                        </p>
+
+                        <input
+                            type="file"
+                            id="fileInput"
+                            accept=".pdf,application/pdf"
+                            hidden
+                        >
+
+                        <button
+                            type="button"
+                            class="browse-btn"
+                            id="browseBtn"
+                        >
+                            Browse Files
+                        </button>
+
+                        <p class="file-limit">
+                            PDF files only · Maximum 20 MB
+                        </p>
+
+                    </div>
+
+
+                    <div
+                        id="uploadStatus"
+                        class="upload-status hidden"
+                    ></div>
+
+
+                    <div class="document-details">
+
+                        <h3>Uploaded Document</h3>
+
+                        <div
+                            id="documentCard"
+                            class="document-card empty-document"
+                        >
+
+                            <div class="pdf-icon">PDF</div>
+
+                            <div class="document-info">
+
+                                <strong id="documentName">
+                                    No document uploaded
+                                </strong>
+
+                                <p id="documentMeta">
+                                    Upload a PDF to get started
+                                </p>
+
+                            </div>
+
+                            <button
+                                type="button"
+                                id="removeDocumentBtn"
+                                class="remove-document-btn"
+                                hidden
+                                title="Remove uploaded document"
+                            >
+                                Remove
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="info-card">
+
+                        <div class="info-icon">✦</div>
+
+                        <div>
+                            <strong>Powered by RAG</strong>
+
+                            <p>
+                                Answers are generated using information
+                                retrieved from your uploaded documents.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <section class="chat-panel">
+
+                    <div class="chat-header">
+
+                        <div>
+                            <h2>Chat with your document</h2>
+
+                            <p id="chatStatus">
+                                Upload a document to start chatting.
+                            </p>
+                        </div>
+
+                        <button
+                            type="button"
+                            class="clear-btn"
+                            id="clearChatBtn"
+                        >
+                            New Chat
+                        </button>
+
+                    </div>
+
+
+                    <div
+                        class="chat-messages"
+                        id="chatMessages"
+                    >
+
+                        <div
+                            class="welcome-message"
+                            id="welcomeMessage"
+                        >
+
+                            <div class="welcome-icon">✦</div>
+
+                            <h2>What would you like to know?</h2>
+
+                            <p>
+                                Ask questions about your uploaded PDF.
+                                I'll find relevant information and explain it.
+                            </p>
+
+                            <div class="suggestion-list">
+
+                                <button
+                                    type="button"
+                                    class="suggestion"
+                                >
+                                    Summarize this document
+                                </button>
+
+                                <button
+                                    type="button"
+                                    class="suggestion"
+                                >
+                                    What are the main topics?
+                                </button>
+
+                                <button
+                                    type="button"
+                                    class="suggestion"
+                                >
+                                    What important information does it contain?
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="chat-input-area">
+
+                        <form id="chatForm">
+
+                            <textarea
+                                id="questionInput"
+                                placeholder="Ask anything about your document..."
+                                rows="1"
+                                disabled
+                            ></textarea>
+
+                            <button
+                                type="submit"
+                                id="sendBtn"
+                                disabled
+                                title="Send message"
+                            >
+                                ↑
+                            </button>
+
+                        </form>
+
+                        <p class="input-note">
+                            AI-generated responses may contain errors.
+                            Verify important information against the source.
+                        </p>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <script
+        src="{{ url_for('static', filename='js/app.js') }}"
+    ></script>
+
+</body>
+
+</html>

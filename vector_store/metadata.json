@@ -1,0 +1,30 @@
+[
+    {
+        "chunk_id": "page_1_chunk_1",
+        "page_number": 1,
+        "text": "VIGNESH BALA R\n8838829386  |  vigneshbala.r17@gmail.com  |  linkedin.com/in/vignesh-bala-r/  |  github.com/vigneshbala-r  |  Chennai\nCAREER OBJECTIVE\nAspiring AI & IoT Developer with knowledge of Machine Learning, Python, JavaScript, SQL, and workflow\nautomation. Seeking an opportunity to apply technical skills in developing innovative AI-driven and IoT solutions\nwhile continuously learning and contributing to organizational success. National Winner of the Smart India\nHackathon 2024, passionate about leveraging technology to solve real-world problems.\nTECHNICAL SKILLS\nLanguages: Python, JavaScript, HTML, CSS\nFrameworks: React JS (Basic), Flask (Basic), n8n, ComfyUI\nDatabases: MySQL (Intermediate)\nAI / ML: Machine Learning, NLP, TF-IDF, Cosine Similarity, NER\nHardware & Tools: ESP32, RFID, Arduino IDE, IoT Systems, GitHub (Basic), Google Sheets API (Basic)\nBI & Visualization: Tableau, Power BI, Matplotlib\nLanguages Known: English (Fluent), Tamil (Native)\nACADEMIC PROJECTS\nVictim",
+        "start_char": 0,
+        "end_char": 992
+    },
+    {
+        "chunk_id": "page_1_chunk_2",
+        "page_number": 1,
+        "text": "Google Sheets API (Basic)\nBI & Visualization: Tableau, Power BI, Matplotlib\nLanguages Known: English (Fluent), Tamil (Native)\nACADEMIC PROJECTS\nVictim Locator 360 | Smart India Hackathon Project | 2024\n• Engineered a fully autonomous Drone & Rover system for the Central Govt. Disaster Management Dept.,\nintegrating obstacle detection, real-time telemetry, and cloud-based remote control.\n• Applied computer vision and sensor fusion for post-disaster rescue in GPS-denied environments; optimized\nfirmware reducing response time by 40%.\nIoT-Based Smart Attendance System | Mini Project | 2024\n• Built a contactless real-time attendance system using ESP32 and RFID with Google Sheets API integration,\neliminating manual processes and reducing overhead by 100%.\nINTERNSHIP EXPERIENCE\nEmbedded Systems & IoT Engineer Intern | TANSAM Siemens | 2024\n• Designed and deployed a Smart Attendance System using RFID and microcontrollers, achieving real-time\nenterprise-level data logging with 99%+ accuracy.\n•",
+        "start_char": 842,
+        "end_char": 1840
+    },
+    {
+        "chunk_id": "page_1_chunk_3",
+        "page_number": 1,
+        "text": "signed and deployed a Smart Attendance System using RFID and microcontrollers, achieving real-time\nenterprise-level data logging with 99%+ accuracy.\n• Integrated hardware and software using Python and Embedded C, ensuring end-to-end system reliability and\nproduction-grade performance.\n• Collaborated cross-functionally to document system architecture and deliver technical reports aligned with\nindustry standards.\nCERTIFICATIONS & ACHIEVEMENTS\n• National Winner — Smart India Hackathon 2024, Hardware Edition | Central Govt. Disaster Management Dept.\n| Competed against 1000+ teams nationwide.\n• Secured competitive internship at TANSAM Siemens in 2nd year of B.Tech, demonstrating early professional\nreadiness and applied engineering expertise.\nEDUCATION\nB.Tech — Artificial Intelligence & Machine Learning | Rajalakshmi Engineering College, Chennai | 2023 – 2027 |\nClass XII (CBSE) | Velammal Vidyalaya Alapakkam, Chennai | 2022 – 2023 | 72.0%\nClass X (CBSE) | Velammal Vidyalaya Alapakkam,",
+        "start_char": 1690,
+        "end_char": 2683
+    },
+    {
+        "chunk_id": "page_1_chunk_4",
+        "page_number": 1,
+        "text": "Chennai | 2023 – 2027 |\nClass XII (CBSE) | Velammal Vidyalaya Alapakkam, Chennai | 2022 – 2023 | 72.0%\nClass X (CBSE) | Velammal Vidyalaya Alapakkam, Chennai | 2020 – 2021 | 66.6%\nCareerPilot | Agentic AI Career Assistant | 2026\n• Built a Flask-based multi-agent assistant for job matching, skill-gap analysis and personalized learning\nplans using Agentic RAG and live job APIs.\n• Generated tailored resumes, cover letters and application answers with LLM reflection, human\napproval and SQLite application tracking.\nCGPA: 7.04",
+        "start_char": 2533,
+        "end_char": 3060
+    }
+]
